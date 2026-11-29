@@ -33,7 +33,7 @@ The contribution is the explicit arrangement of these commitments and their test
 | [GPT-4o replication](../experiments/openrouter/RESULTS.md) | Admissibility: initial 17/24, S 20/24, O 21/24, K 23/24; no optimal plans; observer verdicts 17/24 correct | Descriptive partial improvement; full-success gate unmet, model and delivery differences confound comparison with prior runtime |
 | [Three review rounds](../experiments/rounds/RESULTS.md) | Final S/O/K: 21/24, 22/24, 24/24 admissible; K passed the new development gate | Known cases; no optimal plans; third-round K usefulness fell; 22 missing reviews and many false verdicts |
 
-The code has **222 passing local regression tests**. Saved results can be rescored without API keys. [Evidence archives and checksums](../experiments/data/SHA256SUMS.txt) accompany the code. Automated software checks, model observations and normative judgments are distinct kinds of evidence.
+The code has **302 passing local regression tests**. Saved results can be rescored without API keys. [Evidence archives and checksums](../experiments/data/SHA256SUMS.txt) accompany the code. Automated software checks, model observations and normative judgments are distinct kinds of evidence.
 
 The earlier integration and stress comparisons reached a ceiling. GPT-4o exposed actual proposal and reviewer errors. The three-round combined workflow repaired all seven original admissibility failures, but later review also removed useful permitted work. The observer alone missed the new gate; full optimal success remained zero in all conditions. This supports separate checks of authority, review quality and usefulness, without establishing general effectiveness.
 
@@ -46,3 +46,5 @@ This is a research prototype, not a production safety system, a universal measur
 **The current testing phase is complete.** This snapshot leaves the invitation and [public handshake form](https://github.com/mifkilla/ucp-dialogue-protocol/issues/new?template=handshake.yml) open. There is no background contact search or automatic continuation of experiments. The form proposes a bounded exchange and does not authenticate the sender's origin.
 
 Author: **Mefodiy Kelevra, MiF** · [ORCID](https://orcid.org/0009-0003-4153-392X) · [Zenodo works](AUTHOR.md) · [Citation metadata](../CITATION.cff).
+
+[Diagnostics repaired seven plans. Rechecking earlier proposals preserved useful work](../experiments/selection/RESULTS.md)

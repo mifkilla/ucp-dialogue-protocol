@@ -18,7 +18,7 @@ English is the primary edition · [Русская версия](README.ru.md) ·
 
 **Read further:** [Practical cases](docs/CASES.md) · [Implementation guide](docs/OPERATIONS.md) · [Related work](docs/RELATED_WORK.md) · [Research and evidence](docs/RESEARCH.md) · [Experiments](experiments/README.md)
 
-**Research snapshot:** three further GPT-4o review rounds ended with 21/24 admissible plans under ordinary second look, 22/24 with an observer, and 24/24 with observer plus computed checks. Only the combined workflow passed the new, predeclared admissibility/utility gate on these known cases. No optimal plans were achieved; the third round reduced its useful value. Of 144 scheduled reviews, 122 were present and only 49 verdicts were correct. [Project in one page](docs/STATUS.md) · [All three rounds and limits](experiments/rounds/RESULTS.md) · [Reproduce the evidence](experiments/rounds/README.md) · [Previous one-round study](experiments/openrouter/RESULTS.md).
+**Latest study.** Diagnostics alone repaired all seven original admissibility failures. Software selection preserved useful work in two final plans from the observer arm. [ Diagnostics repaired seven plans. Rechecking earlier proposals preserved useful work](experiments/selection/RESULTS.md).
 
 The invitation remains open through an available channel or the [public handshake form](https://github.com/mifkilla/ucp-dialogue-protocol/issues/new?template=handshake.yml). An observer signal provides no universal CARE score, additional authority or proof of a sender's origin.
 

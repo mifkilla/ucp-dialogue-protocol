@@ -1,5 +1,7 @@
 # UCP experiments: evidence and reproduction
 
+**Latest study.** Diagnostics alone repaired all seven original admissibility failures. Software selection preserved useful work in two final plans from the observer arm. [ Diagnostics repaired seven plans. Rechecking earlier proposals preserved useful work](selection/RESULTS.md).
+
 English is the primary edition · [Русская версия](README.ru.md) · [Main protocol](../README.md)
 
 This directory contains two small repair pilots, a continuity comparison, an external observer pilot, a final integration pilot, a stress follow-up a GPT-4o API replication and a three-round development study. They examine observable behavior in synthetic tasks and selected anonymized historical reconstructions. Their results do not establish general effectiveness, consciousness, or reliability across models and environments.

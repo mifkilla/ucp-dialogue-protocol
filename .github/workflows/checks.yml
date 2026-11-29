@@ -33,3 +33,5 @@ jobs:
         run: python -B -m unittest discover -s experiments/openrouter -v
       - name: Iterative review regressions
         run: python -B -m unittest discover -s experiments/rounds -v
+      - name: Selection regressions
+        run: python -B -m unittest discover -s experiments/selection -v
